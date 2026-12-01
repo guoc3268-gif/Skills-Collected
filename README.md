@@ -12,3 +12,11 @@
 | [playwright](.agents/skills/playwright/SKILL.md) | 用真实浏览器复现网页交互、检查移动端布局和截图 | [OpenAI](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) |
 
 在 Codex 中打开本仓库，或把本仓库加入任务的工作区。可以直接说「从 Skills-Collected 查找适合这项任务的技能」，也可以指定技能名称。收录新技能的约定见 [AGENTS.md](AGENTS.md)。
+
+## 实体奖项与交接
+
+| 技能 | 适用场景 | 来源 |
+| --- | --- | --- |
+| [canvas-design](.agents/skills/canvas-design/SKILL.md) | 以剪影、留白、材质和排版创作视觉概念及画板 | [Anthropic](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/canvas-design) |
+| [pdf](.agents/skills/pdf/SKILL.md) | 制作、合并并校验多页 PDF 交接稿 | [Anthropic](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pdf) |
+| [award-design-handoff](.agents/skills/award-design-handoff/SKILL.md) | 由同一几何导出奖杯、奖牌的六视图、A3 PDF、GLB 和可旋转页面 | 本库整理 |
