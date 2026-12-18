@@ -4,6 +4,7 @@
 
 | 技能 | 适用场景 | 来源 |
 | --- | --- | --- |
+| [bilingual-language-master](.agents/skills/bilingual-language-master/SKILL.md) | 中英文日常沟通、翻译润色、阅读听说、古诗文、考试与表达训练。按意图直接交付、讲解或陪练 | 本仓库原创 |
 | [caveman](.agents/skills/caveman/SKILL.md) | 输入 `$caveman` 开启精简回答，保留技术细节。输入 `stop caveman` 退出 | [JuliusBrussee](https://github.com/JuliusBrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman) |
 | [frontend-design](.agents/skills/frontend-design/SKILL.md) | 设计或优化网页与应用界面，包括布局、字体、配色和响应式设计 | [Anthropic](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design) |
 | [find-skills](.agents/skills/find-skills/SKILL.md) | 查找和评估适合当前任务的第三方技能 | [Vercel Labs](https://github.com/vercel-labs/skills/tree/e7fd0e9e52f029fe87729d8185cb8caf7049f678/skills/find-skills) |
