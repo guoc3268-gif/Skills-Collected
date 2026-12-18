@@ -44,3 +44,19 @@
 | [verification-before-completion](.agents/skills/verification-before-completion/SKILL.md) | 完成前核验结果 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) |
 | [writing-plans](.agents/skills/writing-plans/SKILL.md) | 编写实施计划 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans) |
 | [writing-skills](.agents/skills/writing-skills/SKILL.md) | 编写和验证技能 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills) |
+
+## HyperFrames
+
+[Apache 2.0 许可证](.agents/skills/HYPERFRAMES-LICENSE.txt) · 本地渲染需要 Node.js 22.19+、FFmpeg 和 HyperFrames CLI。
+
+| 技能 | 适用场景 | 来源 |
+| --- | --- | --- |
+| [figma](.agents/skills/figma/SKILL.md) | 将Figma设计转为动画 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/figma) |
+| [hyperframes-cli](.agents/skills/hyperframes-cli/SKILL.md) | 命令行预览与导出 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/hyperframes-cli) |
+| [hyperframes-registry](.agents/skills/hyperframes-registry/SKILL.md) | 查找和复用组件 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/hyperframes-registry) |
+| [hyperframes](.agents/skills/hyperframes/SKILL.md) | 创作和渲染HTML视频 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/hyperframes) |
+| [media-use](.agents/skills/media-use/SKILL.md) | 选用音视频素材与音效 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/media-use) |
+| [remotion-to-hyperframes](.agents/skills/remotion-to-hyperframes/SKILL.md) | 迁移Remotion项目 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/remotion-to-hyperframes) |
+| [reverse-any-video](.agents/skills/reverse-any-video/SKILL.md) | 分析参考视频结构与节奏 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/reverse-any-video) |
+| [slideshow](.agents/skills/slideshow/SKILL.md) | 制作演示文稿 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/slideshow) |
+| [style-sampling](.agents/skills/style-sampling/SKILL.md) | 比较和选择视觉风格 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/style-sampling) |
