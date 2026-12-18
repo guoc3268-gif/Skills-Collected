@@ -10,6 +10,7 @@
 | [threejs-interaction](.agents/skills/threejs-interaction/SKILL.md) | 三维模型的拖拽旋转、鼠标或触屏点选和高亮 | [CloudAI-X](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-interaction) |
 | [threejs-loaders](.agents/skills/threejs-loaders/SKILL.md) | 加载 GLB/glTF 模型、显示进度和处理加载错误 | [CloudAI-X](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-loaders) |
 | [web-design-guidelines](.agents/skills/web-design-guidelines/SKILL.md) | 检查触屏操作、键盘焦点、无障碍和减少动效 | [Vercel Labs](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines) |
+| [webapp-testing](.agents/skills/webapp-testing/SKILL.md) | 用 Python Playwright 和 Chromium 测试本地网页交互、截图和控制台日志，支持启动多个服务 | [Anthropic](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing) |
 | [playwright](.agents/skills/playwright/SKILL.md) | 用真实浏览器复现网页交互、检查移动端布局和截图 | [OpenAI](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright) |
 
 在 Codex 中打开本仓库，或把本仓库加入任务的工作区。可以直接说「从 Skills-Collected 查找适合这项任务的技能」，也可以指定技能名称。收录新技能的约定见 [AGENTS.md](AGENTS.md)。
