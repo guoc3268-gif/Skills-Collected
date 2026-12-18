@@ -22,3 +22,25 @@
 | [canvas-design](.agents/skills/canvas-design/SKILL.md) | 以剪影、留白、材质和排版创作视觉概念及画板 | [Anthropic](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/canvas-design) |
 | [pdf](.agents/skills/pdf/SKILL.md) | 制作、合并并校验多页 PDF 交接稿 | [Anthropic](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pdf) |
 | [award-design-handoff](.agents/skills/award-design-handoff/SKILL.md) | 由同一几何导出奖杯、奖牌的六视图、A3 PDF、GLB 和可旋转页面 | 本库整理 |
+
+## Superpowers
+
+[MIT 许可证](.agents/skills/SUPERPOWERS-LICENSE.txt) · 部分流程需要 Git、Bash、Node.js 或子代理支持。
+
+| 技能 | 适用场景 | 来源 |
+| --- | --- | --- |
+| [brainstorming](.agents/skills/brainstorming/SKILL.md) | 梳理需求和设计方案 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming) |
+| [diagnosing-superpowers](.agents/skills/diagnosing-superpowers/SKILL.md) | 诊断工作流问题 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers) |
+| [dispatching-parallel-agents](.agents/skills/dispatching-parallel-agents/SKILL.md) | 并行分派独立任务 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents) |
+| [executing-plans](.agents/skills/executing-plans/SKILL.md) | 按计划实施 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans) |
+| [finishing-a-development-branch](.agents/skills/finishing-a-development-branch/SKILL.md) | 完成开发分支 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch) |
+| [receiving-code-review](.agents/skills/receiving-code-review/SKILL.md) | 处理审查意见 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review) |
+| [requesting-code-review](.agents/skills/requesting-code-review/SKILL.md) | 请求代码审查 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review) |
+| [subagent-driven-development](.agents/skills/subagent-driven-development/SKILL.md) | 分派子代理实施计划 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development) |
+| [systematic-debugging](.agents/skills/systematic-debugging/SKILL.md) | 系统排查故障 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging) |
+| [test-driven-development](.agents/skills/test-driven-development/SKILL.md) | 测试驱动开发 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development) |
+| [using-git-worktrees](.agents/skills/using-git-worktrees/SKILL.md) | 用Git工作树隔离开发 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees) |
+| [using-superpowers](.agents/skills/using-superpowers/SKILL.md) | 匹配可用技能 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers) |
+| [verification-before-completion](.agents/skills/verification-before-completion/SKILL.md) | 完成前核验结果 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion) |
+| [writing-plans](.agents/skills/writing-plans/SKILL.md) | 编写实施计划 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans) |
+| [writing-skills](.agents/skills/writing-skills/SKILL.md) | 编写和验证技能 | [obra](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills) |
