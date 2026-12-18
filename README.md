@@ -60,3 +60,12 @@
 | [reverse-any-video](.agents/skills/reverse-any-video/SKILL.md) | 分析参考视频结构与节奏 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/reverse-any-video) |
 | [slideshow](.agents/skills/slideshow/SKILL.md) | 制作演示文稿 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/slideshow) |
 | [style-sampling](.agents/skills/style-sampling/SKILL.md) | 比较和选择视觉风格 | [HeyGen](https://github.com/heygen-com/hyperframes/tree/cbd684ee73f2d182aa18659bffe5d449bb2e3b33/skills/style-sampling) |
+
+## 知识地图与可视化
+
+| 技能 | 适用场景 | 来源 |
+| --- | --- | --- |
+| [knowledge-map-visualizer](.agents/skills/knowledge-map-visualizer/SKILL.md) | 将零散概念整理为二维知识地图与可编辑 Markdown，可选 HTML 渲染脚本使用 Python 3 | [lorrainelam](https://github.com/lorrainelam/knowledge-map-visualizer/tree/d4ce3b098d90f159753ee81ec1082aaac481d6e5/skills/knowledge-map-visualizer) |
+| [knowledge-visualizer-3d](.agents/skills/knowledge-visualizer-3d/SKILL.md) | 将具体结构做成可旋转、可点选的三维模型 | [lorrainelam](https://github.com/lorrainelam/knowledge-map-visualizer/tree/d4ce3b098d90f159753ee81ec1082aaac481d6e5/skills/knowledge-visualizer-3d) |
+
+以上两个技能的上游版本未附独立许可证。

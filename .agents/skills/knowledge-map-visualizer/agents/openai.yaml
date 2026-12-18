@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识地图"
+  short_description: "从一个词补齐领域全貌、上下游和易漏事项，交付可视化 HTML 与可编辑清单"
+  default_prompt: "使用 $knowledge-map-visualizer，从我给的碎片出发，补齐相关领域的上下游，标出我没想到的环节和最先要核对的事，生成可视化 HTML 和 Markdown。"
